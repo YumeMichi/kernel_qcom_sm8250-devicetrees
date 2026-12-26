@@ -3482,6 +3482,12 @@
 };
 
 &soc {
+	thermal-message {
+		compatible = "xiaomi,thermal-message";
+		panel = <&dsi_m82_42_02_0b_dual_dphy_video
+			 &dsi_m82_36_02_0a_dual_dphy_video>;
+	};
+
 	bluetooth: bt_qca6390 {
 		compatible = "qcom,qca6390";
 		pinctrl-names = "default";
